@@ -1,0 +1,324 @@
+   <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steeve Design | Design Graphique Professionnel à Madagascar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .intro {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .intro h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid #667eea;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(102,126,234,0.3);
+        }
+        
+        .service-card h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .service-card .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #764ba2;
+            margin: 1rem 0;
+        }
+        
+        .service-card p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        
+        .packs {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .packs h2 {
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+        
+        .pack-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .pack-item {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .pack-item h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .pack-item .pack-price {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+        
+        .contact {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .contact h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-info {
+            font-size: 1.2rem;
+            margin: 1rem 0;
+        }
+        
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(102,126,234,0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102,126,234,0.6);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #333;
+            color: white;
+            margin-top: 3rem;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .services {
+                grid-template-columns: 1fr;
+            }
+            
+            .pack-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎨 Steeve Design</h1>
+        <p>Design Graphique Professionnel | Antananarivo, Madagascar</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Créez une Image Professionnelle pour Votre Business</h2>
+            <p>Designs de qualité pour entrepreneurs, commerces et créateurs de contenu à Madagascar. Rapide, abordable et professionnel.</p>
+            <span class="badge">✓ Livraison Rapide</span>
+            <span class="badge">✓ Révisions Incluses</span>
+            <span class="badge">✓ Prix Transparents</span>
+        </div>
+
+        <h2 style="text-align: center; color: #667eea; margin-bottom: 2rem; font-size: 2rem;">📋 Mes Services</h2>
+        
+        <div class="services">
+            <div class="service-card">
+                <h3>📱 Post Réseaux Sociaux</h3>
+                <div class="price">5 000 Ar</div>
+                <p>Design professionnel pour Instagram, Facebook, ou Twitter. Format optimisé, texte inclus.</p>
+                <p><strong>Idéal pour :</strong> Annonces, promotions, citations motivantes</p>
+            </div>
+
+            <div class="service-card">
+                <h3>🎯 Logo Simple</h3>
+                <div class="price">20 000 Ar</div>
+                <p>Logo unique pour votre marque. 2 révisions incluses. Fichiers haute résolution.</p>
+                <p><strong>Formats :</strong> PNG, JPG (transparent disponible)</p>
+            </div>
+
+            <div class="service-card">
+                <h3>📄 Flyer / Affiche A4</h3>
+                <div class="price">10 000 Ar</div>
+                <p>Flyer publicitaire ou affiche événement. Design attractif et impactant.</p>
+                <p><strong>Parfait pour :</strong> Événements, promotions, publicités</p>
+            </div>
+
+            <div class="service-card">
+                <h3>🎬 Miniature YouTube</h3>
+                <div class="price">5 000 Ar</div>
+                <p>Miniature accrocheuse pour vos vidéos YouTube. Texte percutant inclus.</p>
+                <p><strong>Format :</strong> 1280x720px optimisé YouTube</p>
+            </div>
+
+            <div class="service-card">
+                <h3>💼 Carte de Visite</h3>
+                <div class="price">8 000 Ar</div>
+                <p>Design professionnel recto-verso. Prête pour l'impression.</p>
+                <p><strong>Format :</strong> 85x55mm standard</p>
+            </div>
+
+            <div class="service-card">
+                <h3>🍽️ Menu Restaurant</h3>
+                <div class="price">15 000 Ar</div>
+                <p>Menu élégant pour restaurant ou café. Mise en page professionnelle.</p>
+                <p><strong>Options :</strong> A4 ou format personnalisé</p>
+            </div>
+        </div>
+
+        <div class="packs">
+            <h2>💎 Packs Économiques</h2>
+            <p style="margin-bottom: 2rem; font-size: 1.1rem;">Économisez en commandant en pack !</p>
+            
+            <div class="pack-grid">
+                <div class="pack-item">
+                    <h4>📦 Pack Social Media</h4>
+                    <div class="pack-price">20 000 Ar</div>
+                    <p>5 Posts Réseaux Sociaux</p>
+                    <p style="opacity: 0.9; margin-top: 0.5rem;">Économie : 5 000 Ar</p>
+                </div>
+
+                <div class="pack-item">
+                    <h4>🚀 Pack Starter Business</h4>
+                    <div class="pack-price">50 000 Ar</div>
+                    <p>Logo + Carte de Visite + 3 Posts</p>
+                    <p style="opacity: 0.9; margin-top: 0.5rem;">Économie : 13 000 Ar</p>
+                </div>
+
+                <div class="pack-item">
+                    <h4>👑 Pack Identité Complète</h4>
+                    <div class="pack-price">80 000 Ar</div>
+                    <p>Logo + Carte de Visite + Flyer + 5 Posts</p>
+                    <p style="opacity: 0.9; margin-top: 0.5rem;">Économie : 20 000 Ar</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h2>📞 Contactez-moi</h2>
+            <p>Prêt à donner une image professionnelle à votre business ?</p>
+            <div class="contact-info">
+                📧 Email : <a href="mailto:francksteven635@gmail.com">francksteven635@gmail.com</a>
+            </div>
+            <p style="margin-top: 1rem; color: #666;">Réponse sous 24h maximum | Paiement Mobile Money accepté</p>
+            <a href="mailto:francksteven635@gmail.com?subject=Demande de devis - Steeve Design" class="cta-button">
+                Demander un Devis Gratuit
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Steeve Design | Antananarivo, Madagascar</p>
+        <p style="margin-top: 0.5rem; opacity: 0.8;">Design Graphique Professionnel pour Tous</p>
+    </footer>
+</body>
+</html>
